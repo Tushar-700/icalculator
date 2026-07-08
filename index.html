@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instant Addition Calculator</title>
+    <link rel="stylesheet" href="calc.css">
+
+</head>
+
+<body>
+    <div class="box1">
+        <div class="olbtn">
+        <button id="bounceBtn" onclick="changeColor()">Just</button>
+        <button  onclick="changeColor()">Click </button>
+        <button  onclick="changeColor()"> Me</button>
+        </div>
+        
+
+    </div>
+
+    <div class="calculator-card">
+        <h2> Add 2 numbers</h2>
+
+        <div class="input-group">
+            <label for="num1">Number 1</label>
+            <input type="number" id="num1" placeholder="Enter a number" step="any">
+            <div class="error-message" id="error1">Please enter a valid number</div>
+        </div>
+
+        <div class="input-group">
+            <label for="num2">Number 2</label>
+            <input type="number" id="num2" placeholder="Enter a number" step="any">
+            <div class="error-message" id="error2">Please enter a valid number</div>
+        </div>
+
+        <div class="result-container">
+            <div class="result-label">Sum </div>
+            <div class="result-display" id="result">0</div>
+        </div>
+    </div>
+
+    <script src="calc.js"> </script>
+
+</body>
+
+</html>
